@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marks Program</title>
+</head>
+<body>
+
+<script>
+
+let marks = [70, 85, 90, 60, 75, 88, 95, 67, 80, 72];
+
+let highest = Math.max(...marks);
+let lowest = Math.min(...marks);
+
+let total = 0;
+
+for(let i = 0; i < marks.length; i++){
+    total += marks[i];
+}
+
+let average = total / marks.length;
+
+console.log("Marks: " + marks);
+console.log("Highest Mark: " + highest);
+console.log("Lowest Mark: " + lowest);
+console.log("Average Mark: " + average);
+
+</script>
+
+</body>
+</html>
